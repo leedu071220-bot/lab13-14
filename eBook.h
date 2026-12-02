@@ -38,7 +38,7 @@ namespace Leedayoung2649098
             
             os << title << "(";
             os.width(4); os.fill('0');
-            os << id << "):" << getPrice() << " won (" << rate << " eBook)\n";
+            os << id << "):" << getPrice() << " won (" << rate << "%" << " eBook)\n";
         }
 
         friend std::ostream& operator<<(std::ostream& os, const eBook& e)
